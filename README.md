@@ -8,6 +8,8 @@ The app is not code-signed, so Windows may say it protected your PC. If you down
 
 This is a first version, tested on one Windows PC. Keep your original video.
 
+Or use it in the browser, with nothing to install: <https://gupit-lac.vercel.app/app/>
+
 SHA-256 of version 0.1.0: `37a3b57274ff86295f99bbd9ec776c9cf0e47fa3b141bd4570cc4cb6e4d76b32`
 
 This repository holds downloads and bug reports only. To report a problem, open an issue. Issues are public, so do not attach videos or screenshots that show private information.
